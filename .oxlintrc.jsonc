@@ -1,0 +1,21 @@
+{
+	"$schema": "./node_modules/oxlint/configuration_schema.json",
+	"plugins": ["typescript", "unicorn", "oxc"],
+	"options": {
+		"typeAware": true,
+		"typeCheck": true,
+		"reportUnusedDisableDirectives": "error"
+	},
+	"categories": {
+		"correctness": "error",
+		"style": "warn",
+		"suspicious": "error",
+		"pedantic": "warn",
+		"perf": "error",
+		"restriction": "error"
+	},
+	"rules": {},
+	"env": {
+		"builtin": true
+	}
+}

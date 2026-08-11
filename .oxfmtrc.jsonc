@@ -1,0 +1,37 @@
+{
+	"$schema": "./node_modules/oxfmt/configuration_schema.json",
+	"arrowParens": "always",
+	"bracketSpacing": true,
+	"embeddedLanguageFormatting": "auto",
+	"endOfLine": "lf",
+	"ignorePatterns": [],
+	"insertFinalNewline": true,
+	"jsdoc": {
+		"addDefaultToDescription": true,
+		"bracketSpacing": false,
+		"capitalizeDescriptions": true,
+		"commentLineStrategy": "singleLine",
+		"descriptionTag": false,
+		"descriptionWithDot": false,
+		"keepUnparsableExampleIndent": false,
+		"lineWrappingStyle": "greedy",
+		"preferCodeFences": true,
+		"separateReturnsFromParam": true,
+		"separateTagGroups": true
+	},
+
+	"objectWrap": "collapse",
+	"overrides": [],
+	"printWidth": 120,
+	"proseWrap": "preserve",
+	"quoteProps": "as-needed",
+	"semi": false,
+	"singleQuote": true,
+	"sortImports": true,
+	"sortPackageJson": {
+		"sortScripts": false
+	},
+	"tabWidth": 4,
+	"trailingComma": "all",
+	"useTabs": false
+}
